@@ -39,10 +39,9 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [View the solution on Frontend Mentor](YOUR_FRONTEND_MENTOR_SOLUTION_URL)
-- Live Site URL: [View the live website](YOUR_LIVE_SITE_URL)
-- GitHub Repository: [View the source code](YOUR_GITHUB_REPOSITORY_URL)
-
+- Solution URL: https://www.frontendmentor.io/solutions/easybank-landing-page-zeBukd2E7Z
+- Live Site URL: https://easybank-landing-page-eight-alpha.vercel.app/
+- GitHub Repository: https://github.com/Ajayi-Comfort-Tolulope/-Easybank-landing-page/
 ---
 
 ## My Process
